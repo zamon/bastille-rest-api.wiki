@@ -96,3 +96,15 @@
 {
     "output": "Deleting Jail: demo.\nNote: jail console logs archived.\n/var/log/bastille/demo_console.log-2025-07-25\n"
 }
+
+# Clone jail
+### URI: /clone-jail [POST]
+### Request:
+{
+    "jail_template": "demo",
+    "jail_target": "demo1",
+    "ip_address": "10.2.1.2"
+}
+
+### Response:
+in progress
